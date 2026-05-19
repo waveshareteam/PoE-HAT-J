@@ -1,39 +1,57 @@
-# PoE-HAT-J
+# Waveshare PoE HAT (J) Product 
 
-#### 介绍
-{**以下是 Gitee 平台说明，您可以替换此简介**
-Gitee 是 OSCHINA 推出的基于 Git 的代码托管平台（同时支持 SVN）。专为开发者提供稳定、高效、安全的云端软件开发协作平台
-无论是个人、团队、或是企业，都能够用 Gitee 实现代码托管、项目管理、协作开发。企业项目请看 [https://gitee.com/enterprises](https://gitee.com/enterprises)}
+[中文](README_ZH.md)
 
-#### 软件架构
-软件架构说明
+The PoE HAT (J) is a Power over Ethernet (PoE) expansion board designed for Raspberry Pi 5, supporting the IEEE 802.3af/at networking standards. When used with a PoE router or switch that supports IEEE 802.3af/at standards, it enables both network connectivity and power supply for the Raspberry Pi through a single Ethernet cable.
 
 
-#### 安装教程
-
-1.  xxxx
-2.  xxxx
-3.  xxxx
-
-#### 使用说明
-
-1.  xxxx
-2.  xxxx
-3.  xxxx
-
-#### 参与贡献
-
-1.  Fork 本仓库
-2.  新建 Feat_xxx 分支
-3.  提交代码
-4.  新建 Pull Request
+- [Purchase Link](https://www.waveshare.com/PoE-HAT-J.htm)
+- [Documentation](https://docs.waveshare.com/PoE-HAT-J/)
 
 
-#### 特技
+![Product Image](./assets/PoE-HAT-J-1.webp)
+---
 
-1.  使用 Readme\_XXX.md 来支持不同的语言，例如 Readme\_en.md, Readme\_zh.md
-2.  Gitee 官方博客 [blog.gitee.com](https://blog.gitee.com)
-3.  你可以 [https://gitee.com/explore](https://gitee.com/explore) 这个地址来了解 Gitee 上的优秀开源项目
-4.  [GVP](https://gitee.com/gvp) 全称是 Gitee 最有价值开源项目，是综合评定出的优秀开源项目
-5.  Gitee 官方提供的使用手册 [https://gitee.com/help](https://gitee.com/help)
-6.  Gitee 封面人物是一档用来展示 Gitee 会员风采的栏目 [https://gitee.com/gitee-stars/](https://gitee.com/gitee-stars/)
+## 🔧 Configuration
+
+You can find detailed configuration information on the product wiki page
+
+---
+
+## 🛠️ Contributing
+
+We welcome contributions! Here’s how you can help:
+
+1. Fork the repository.
+2. Create a new branch for your feature or bug fix.
+3. Commit your changes with clear descriptions.
+4. Submit a pull request for review.
+
+---
+
+## 🧩 Issues and Support
+
+If you encounter any issues:
+
+- Check the [Issues](https://github.com/waveshareteam/poe-hat-j/issues) section.
+- Create a new issue with detailed information.
+- Refer to the documentation for troubleshooting tips.
+- Contact the Waveshare team and provide the order number to obtain technical support.
+
+---
+
+## 📜 License
+
+This repository is licensed under the Apache License License. See the [LICENSE](LICENSE) file for details.
+
+---
+
+## 🙌 Acknowledgments
+
+- Waveshare for their excellent hardware platforms and software support
+- The Espressif Team for their continuous support.
+- Open-source contributors who make these projects possible.
+
+---
+
+Thank you for using Waveshare Electronics Products! 🚀
